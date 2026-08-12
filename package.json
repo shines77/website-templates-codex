@@ -1,0 +1,9 @@
+{
+  "name": "guo-dev-website-templates",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate-templates.mjs",
+    "check": "node scripts/check-templates.mjs"
+  }
+}
